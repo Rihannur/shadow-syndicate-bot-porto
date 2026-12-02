@@ -27,10 +27,10 @@ Bot dapat memproses teks sekaligus lampiran atau tautan dalam satu perintah:
 - Sistem cooldown terpisah untuk setiap kombinasi `(key, model)` agar bot tidak membuang request ke key atau model yang sedang bermasalah.
 - **Model Picker (`ModelPickerView`):** jika model pilihan tidak tersedia di semua key, bot menampilkan dropdown agar pengguna dapat memilih model lain secara manual atau menjadikannya default.
 
-### 4. Memori Hybrid & Penyimpanan Permanen
+### 4. Memori Hybrid & Database (SQLite WAL)
 - Memisahkan konteks percakapan **DM (privat)** dan **Channel Server (grup)**.
 - **Passive Channel Buffer:** mencatat obrolan terbaru di channel ke RAM lokal tanpa memakai token API hingga bot dipanggil.
-- Semua preferensi pengguna, daftar channel auto-chat, riwayat obrolan, dan pengingat disimpan di **SQLite (`WAL` mode)** menggunakan thread terpisah agar event loop Discord tidak terblokir.
+- Semua preferensi pengguna, daftar channel auto-chat, riwayat obrolan, dan pengingat disimpan di **SQLite (`WAL` mode)** sehingga data tetap aman dan tidak hilang saat bot restart, dijalankan di thread terpisah agar event loop Discord tidak terblokir.
 
 ### 5. Pengingat & Utilitas Tambahan
 - `/ingatkan`: timer pengingat (1 detik sampai 24 jam) yang disimpan di database sehingga tetap berjalan meski bot sempat restart.
