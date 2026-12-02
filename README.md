@@ -1,4 +1,4 @@
-# Shadow Syndicate Bot
+# Porto bot Example
 
 Bot Discord asisten AI multimodal yang dibangun menggunakan `discord.py`, native Google GenAI SDK (`google-genai`), dan penyimpanan persisten SQLite (WAL mode). Dirancang agar stabil untuk penggunaan harian di DM maupun channel server dengan dukungan streaming real-time, pemrosesan banyak format file, dan rotasi multi API key otomatis.
 
