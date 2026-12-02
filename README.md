@@ -63,8 +63,8 @@ Bot dapat memproses teks sekaligus lampiran atau tautan dalam satu perintah:
 
 1. Clone repository ini lalu masuk ke foldernya:
 ```bash
-git clone https://github.com/USERNAME/NAMA-REPO.git
-cd NAMA-REPO
+git clone https://github.com/Rihannur/shadow-syndicate-bot-porto
+cd shadow-syndicate-bot-porto
 ```
 
 2. Install dependensi:
